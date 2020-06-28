@@ -17,8 +17,8 @@ This wiki describes set up for heroku.
 - Move To `AppDashboard > Resources > Add-ons > Heroku Postgres > Settings`
 - Select `View Credentials`
 
-| Heroku Postgres | Strapi env | Note |
-| --- | --- |
+| Heroku postgres - env | Strapi - env | Note |
+| --- | --- | --- |
 | Host | DATABASE_HOST | ー |
 | Database | DATABASE_NAME | ー |
 | User | DATABASE_USERNAME | ー |
