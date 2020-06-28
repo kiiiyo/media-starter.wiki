@@ -9,7 +9,7 @@ This wiki describes set up for heroku.
 
 
 - Move for `AppDashboard > Resources > Add-ons`
-- Find `Heroku Postgres`
+- Please select add-ons for `Heroku Postgres`
 
 
 
