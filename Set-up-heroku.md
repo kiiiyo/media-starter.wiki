@@ -14,4 +14,6 @@ This wiki describes set up for heroku.
 
 ### Config
 
+- Move for `AppDashboard > Resources > Add-ons > Heroku Postgres > Settings > View Credentials`
+
 
