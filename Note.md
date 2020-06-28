@@ -23,7 +23,9 @@
 
 - [Deploy Strapi app on Heroku using Postgres add-on](https://www.youtube.com/watch?v=Qd-xpaT0c48)
 
+## Blog
 
+- [Node.js製のヘッドレスCMSの "strapi" をAzureにいい感じにデプロイできるように試してみた](https://aadojo.alterbooth.com/entry/2019/12/05/060000)
 
 
 
