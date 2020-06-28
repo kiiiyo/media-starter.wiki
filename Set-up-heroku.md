@@ -9,11 +9,12 @@ This wiki describes set up for heroku.
 
 ### Setup Heroku Postgres
 
-- Move for `AppDashboard > Resources > Add-ons`
+- Move To `AppDashboard > Resources > Add-ons`
 - Please select add-ons for `Heroku Postgres`
 
 ### Config
 
-- Move for `AppDashboard > Resources > Add-ons > Heroku Postgres > Settings > View Credentials`
+- Move To `AppDashboard > Resources > Add-ons > Heroku Postgres > Settings`
+- Select `View Credentials`
 
 
