@@ -6,4 +6,4 @@
 
 ### Other
 
-- [**Note**](#)
+- [**Note**](https://github.com/kiiiyo/media-starter/wiki/Note)
