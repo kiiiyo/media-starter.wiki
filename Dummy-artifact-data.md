@@ -62,7 +62,7 @@
 
 ## 画像の表示
 
-![](https://picsum.photos/536/354)
+![](https://picsum.photos/640/480/?random)
 
 ## ソースコードの表示
 
