@@ -50,7 +50,7 @@ Content type about article.
 
 - Type: `Relation`
 - Relation: `Tag` 
-  - Article(tags) < = > Tag(articles): `n : n`
+  - Article(tags) <=> Tag(articles): `n : n`
 
 ### author
 
