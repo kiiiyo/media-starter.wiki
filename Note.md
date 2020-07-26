@@ -12,7 +12,7 @@
 ## Github
 
 - [tsubakimoto / strapi-tutorial](https://github.com/tsubakimoto/strapi-tutorial)
--[https://github.com/takefumi-yoshii/recoil-sandbox]
+- [takefumi-yoshii/recoil-sandbox](https://github.com/takefumi-yoshii/recoil-sandbox)
 
 ## Qiita
 
