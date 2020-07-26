@@ -14,6 +14,41 @@ Content type about article.
 - tags
 - user
 
-## Field type
+## Field item
 
+### title
+
+- Type: `Single Line Text`
+
+### slug
+
+- Type: ``
+
+### description
+
+- Type: ``
+
+### date
+
+- Type: ``
+
+### content
+
+- Type: ``
+
+### coverImage
+
+- Type: ``
+
+### category
+
+- Type: ``
+
+### tags
+
+- Type: ``
+
+### user
+
+- Type: ``
 
