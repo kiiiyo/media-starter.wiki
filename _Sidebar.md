@@ -8,7 +8,7 @@
 
 - [**Artivle**](https://github.com/kiiiyo/media-starter/wiki/Content-type-for-article)
 - [**Category**](https://github.com/kiiiyo/media-starter/wiki/Content-type-for-category)
-- [**Tag**](#)
+- [**Tag**](https://github.com/kiiiyo/media-starter/wiki/Content-type-for-tag)
 
 ### Other
 
