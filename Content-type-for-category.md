@@ -26,6 +26,6 @@ Content type about category.
 ### Articles
 
 - Type: `Relation`
-- Relation: `Category` 
+- Relation: `Articles` 
   - Category(articles) => Article(category)   : `1 : n`
 
