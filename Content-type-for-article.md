@@ -18,37 +18,37 @@ Content type about article.
 
 ### title
 
-- Type: `Single Line Text`
+- Type: `Text`
 
 ### slug
 
-- Type: ``
+- Type: `UID`
 
 ### description
 
-- Type: ``
+- Type: `Text`
 
 ### date
 
-- Type: ``
+- Type: `Date`
 
 ### content
 
-- Type: ``
+- Type: `Rich text`
 
 ### coverImage
 
-- Type: ``
+- Type: `Media`
 
 ### category
 
-- Type: ``
+- Type: `Relation`
 
 ### tags
 
-- Type: ``
+- Type: `Relation`
 
 ### user
 
-- Type: ``
+- Type: `Relation`
 
