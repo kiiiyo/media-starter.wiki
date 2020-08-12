@@ -3,6 +3,7 @@
 ### Set up
 
 - [**Heroku**](https://github.com/kiiiyo/media-starter/wiki/Set-up-heroku)
+- [**Cloudinary**](https://github.com/kiiiyo/media-starter/wiki/Set-up-cloudinary)
 
 ### Content type
 
