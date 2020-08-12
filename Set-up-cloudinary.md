@@ -2,6 +2,42 @@
 
 This wiki describes set up for cloudinary.
 
+## Frow
+
+### Make cloudinary account
+
+```
+# .env
+
+CLOUDINARY_NAME=
+CLOUDINARY_KEY=
+CLOUDINARY_SECRET=
+```
+
+### Install cloudinary package
+
+```
+yarn add strapi-provider-upload-cloudinary
+```
+
+### Make config files
+
+```
+./config/plugins.js
+```
+
+```
+module.exports = ({ env }) => ({
+  upload: {
+    provider: "cloudinary",
+    providerOptions: {
+      cloud_name: env("CLOUDINARY_NAME"),
+      api_key: env("CLOUDINARY_KEY"),
+      api_secret: env("CLOUDINARY_SECRET"),
+    },
+  },
+});
+```
 
 
 ## Note
