@@ -4,7 +4,7 @@ This wiki describes set up for cloudinary.
 
 ## Frow
 
-### Make cloudinary account
+### Make cloudinary account and set up environment val
 
 ```
 # .env
