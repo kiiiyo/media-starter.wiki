@@ -5,6 +5,10 @@
 - [Strapi - Open source Node.js Headless CMS](https://strapi.io/)
 - [Strapi Documentation](https://strapi.io/documentation/v3.x/getting-started/introduction.html)
 
+## Next.js
+
+- [2020年初頭における Next.js をベースとしたフロントエンドの環境構築](https://qiita.com/syuji-higa/items/931e44046c17f53b432b)
+
 ## Tools
 
 - [Docker hub - strapi/strapi](https://hub.docker.com/r/strapi/strapi/tags)
